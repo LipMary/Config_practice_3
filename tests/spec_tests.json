@@ -1,0 +1,6 @@
+[
+  {"op": "load_const", "B": 350},
+  {"op": "read_mem", "B": 466},
+  {"op": "write_mem"},
+  {"op": "bit_not", "B": 107}
+]
