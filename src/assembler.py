@@ -29,7 +29,7 @@ def encode_instruction(cmd):
 
 def main():
     if len(sys.argv) < 3:
-        print("Использование: python3 src/assembler.py <src.json> <out.bin> [--test]")
+        print("Usage: assembler.py <src.json> <out.bin> [--test]")
         sys.exit(1)
 
     src_path = sys.argv[1]
