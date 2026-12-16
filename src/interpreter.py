@@ -38,7 +38,7 @@ def run_uvm(binary_data):
 
 def main():
     if len(sys.argv) < 5:
-        print("Использование: interpreter.py <in.bin> <dump.json> <start> <end>")
+        print("Usage: interpreter.py <in.bin> <dump.json> <start> <end>")
         sys.exit(1)
 
     bin_path = sys.argv[1]
